@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-[#050814] dark:text-slate-100 font-sans antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 dark:bg-[#0b1124]/80 backdrop-blur-xl border border-slate-200/80 dark:border-slate-800/80 shadow-sm;
+}
+
+.glass-panel {
+  @apply bg-white/90 dark:bg-[#0d142a]/90 backdrop-blur-xl border border-slate-200 dark:border-slate-800;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-700 rounded-full;
+}

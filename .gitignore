@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+backend/dist/
+frontend/dist/
+*.tsbuildinfo
+
+# Local SQLite database & encrypted file storage
+backend/database/*.db
+backend/database/*.db-wal
+backend/database/*.db-shm
+backend/storage/*
+!backend/storage/.gitkeep
+!backend/database/.gitkeep
+storage/*
+
+# Environment secrets
+.env
+backend/.env
+frontend/.env
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
